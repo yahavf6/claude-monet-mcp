@@ -6,7 +6,7 @@
 }
 
 .app-header {
-  height: 64px;
+  height: 80px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -23,7 +23,7 @@
 }
 
 .app-header .logo {
-  height: 36px;
+  height: 64px;
   width: auto;
   object-fit: contain;
 }
