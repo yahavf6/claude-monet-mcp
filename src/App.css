@@ -11,9 +11,9 @@
   align-items: center;
   justify-content: space-between;
   padding: 0 24px;
-  border-bottom: 1px solid #2d3748;
-  background: #1a1a2e;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid #e0e0e0;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
 .header-brand {
@@ -29,7 +29,7 @@
 }
 
 .tagline {
-  color: #a0aec0;
+  color: #64748b;
   font-size: 14px;
   font-style: italic;
   font-weight: 300;
@@ -38,7 +38,7 @@
 .github-link {
   display: flex;
   align-items: center;
-  color: #ffffff;
+  color: #1a1a1a;
   text-decoration: none;
   transition: color 0.2s ease, transform 0.2s ease;
   padding: 8px;
@@ -46,9 +46,9 @@
 }
 
 .github-link:hover {
-  color: #a0aec0;
+  color: #4a5568;
   transform: scale(1.1);
-  background: rgba(160, 174, 192, 0.1);
+  background: rgba(0, 0, 0, 0.05);
 }
 
 .excalidraw-container {
