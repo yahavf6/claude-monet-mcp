@@ -9,16 +9,46 @@
   height: 64px;
   display: flex;
   align-items: center;
+  justify-content: space-between;
   padding: 0 24px;
-  border-bottom: 1px solid #e0e0e0;
-  background: #ffffff;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid #2d3748;
+  background: #1a1a2e;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
 
 .app-header .logo {
-  height: 48px;
+  height: 36px;
   width: auto;
   object-fit: contain;
+}
+
+.tagline {
+  color: #a0aec0;
+  font-size: 14px;
+  font-style: italic;
+  font-weight: 300;
+}
+
+.github-link {
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.github-link:hover {
+  color: #a0aec0;
+  transform: scale(1.1);
+  background: rgba(160, 174, 192, 0.1);
 }
 
 .excalidraw-container {
