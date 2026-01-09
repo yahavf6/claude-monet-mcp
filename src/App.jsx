@@ -53,7 +53,7 @@ function App() {
         <img src="/claude-monet-mcp-long-logo.webp" alt="Claude Monet MCP" className="logo" />
         <span className="tagline">Sketch ideas for AI</span>
         <a
-          href="https://github.com/yahavfuchs/claude-monet-mcp"
+          href="https://github.com/yahavf6/claude-monet-mcp"
           target="_blank"
           rel="noopener noreferrer"
           className="github-link"
