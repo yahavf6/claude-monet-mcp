@@ -9,30 +9,27 @@
   height: 80px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 24px;
   padding: 0 24px;
   border-bottom: 1px solid #e0e0e0;
   background: #ffffff;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
-.header-brand {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
 .app-header .logo {
   height: 64px;
   width: auto;
   object-fit: contain;
+  flex-shrink: 0;
 }
 
 .tagline {
+  flex: 1;
+  text-align: center;
   color: #64748b;
-  font-size: 14px;
+  font-size: 20px;
   font-style: italic;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 .github-link {

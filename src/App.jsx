@@ -50,10 +50,8 @@ function App() {
   return (
     <div className="app-container">
       <header className="app-header">
-        <div className="header-brand">
-          <img src="/claude-monet-mcp-long-logo.webp" alt="Claude Monet MCP" className="logo" />
-          <span className="tagline">Sketch ideas for AI</span>
-        </div>
+        <img src="/claude-monet-mcp-long-logo.webp" alt="Claude Monet MCP" className="logo" />
+        <span className="tagline">Sketch ideas for AI</span>
         <a
           href="https://github.com/yahavfuchs/claude-monet-mcp"
           target="_blank"
