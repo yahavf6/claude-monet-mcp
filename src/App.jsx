@@ -1,6 +1,7 @@
 import { useState, useCallback } from 'react';
 import { Excalidraw, exportToSvg } from '@excalidraw/excalidraw';
 import '@excalidraw/excalidraw/index.css';
+import './App.css';
 
 // Simple debounce utility
 const debounce = (fn, ms) => {
@@ -47,18 +48,23 @@ function App() {
   );
 
   return (
-    <div style={{ width: '100vw', height: '100vh' }}>
-      <Excalidraw
-        excalidrawAPI={(api) => setExcalidrawAPI(api)}
-        onChange={syncSvg}
-        UIOptions={{
-          canvasActions: {
-            loadScene: false,
-            export: false,
-            saveAsImage: false,
-          }
-        }}
-      />
+    <div className="app-container">
+      <header className="app-header">
+        <img src="/claude-monet-mcp-with-text.webp" alt="Claude Monet MCP" className="logo" />
+      </header>
+      <div className="excalidraw-container">
+        <Excalidraw
+          excalidrawAPI={(api) => setExcalidrawAPI(api)}
+          onChange={syncSvg}
+          UIOptions={{
+            canvasActions: {
+              loadScene: false,
+              export: false,
+              saveAsImage: false,
+            }
+          }}
+        />
+      </div>
     </div>
   );
 }
