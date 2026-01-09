@@ -4,6 +4,13 @@
   "description": "MCP server that gives Claude 'eyes' - sketch in Excalidraw, Claude reads the SVG",
   "type": "module",
   "main": "server.js",
+  "bin": {
+    "claude-monet-mcp": "./server.js"
+  },
+  "files": [
+    "server.js",
+    "dist/"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
