@@ -1,5 +1,5 @@
 import { useState, useCallback } from 'react';
-import { Excalidraw, exportToSvg } from '@excalidraw/excalidraw';
+import { Excalidraw, exportToSvg, MainMenu } from '@excalidraw/excalidraw';
 import '@excalidraw/excalidraw/index.css';
 import './App.css';
 
@@ -63,7 +63,14 @@ function App() {
               saveAsImage: false,
             }
           }}
-        />
+        >
+          <MainMenu>
+            <MainMenu.DefaultItems.ToggleTheme />
+            <MainMenu.DefaultItems.ChangeCanvasBackground />
+            <MainMenu.DefaultItems.ClearCanvas />
+            <MainMenu.DefaultItems.Help />
+          </MainMenu>
+        </Excalidraw>
       </div>
     </div>
   );
