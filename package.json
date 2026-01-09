@@ -17,18 +17,25 @@
     "start": "node server.js",
     "dev:full": "pnpm run build && pnpm start"
   },
-  "keywords": ["mcp", "excalidraw", "sketch", "visual-input", "claude"],
+  "keywords": [
+    "mcp",
+    "excalidraw",
+    "sketch",
+    "visual-input",
+    "claude"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0",
     "@excalidraw/excalidraw": "^0.18.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
     "express": "^4.18.0",
+    "open": "^11.0.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0"
   },
   "devDependencies": {
-    "vite": "^5.0.0",
-    "@vitejs/plugin-react": "^4.0.0"
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^5.0.0"
   }
 }

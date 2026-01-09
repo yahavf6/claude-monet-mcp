@@ -5,6 +5,7 @@ import { ListToolsRequestSchema, CallToolRequestSchema } from '@modelcontextprot
 import express from 'express';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
+import open from 'open';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -94,9 +95,10 @@ app.post('/api/svg', (req, res) => {
 
 // Start Express server
 const PORT = 3000;
-app.listen(PORT, () => {
+app.listen(PORT, async () => {
   console.log(`Web interface running at http://localhost:${PORT}`);
   console.log('MCP server running on stdio');
+  await open(`http://localhost:${PORT}`);
 });
 
 // Start MCP server on stdio
