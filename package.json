@@ -15,7 +15,8 @@
     "dev": "vite",
     "build": "vite build",
     "start": "node server.js",
-    "dev:full": "pnpm run build && pnpm start"
+    "dev:full": "pnpm run build && pnpm start",
+    "release": "release-it"
   },
   "keywords": [
     "mcp",
@@ -36,6 +37,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.0.0",
+    "release-it": "^19.2.3",
     "vite": "^5.0.0"
   }
 }
