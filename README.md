@@ -82,7 +82,7 @@ pnpm run build
 pnpm start
 ```
 
-The web interface will be available at `http://localhost:3000`
+The web interface will be available at `http://localhost:51423`
 
 ### Configure MCP
 
@@ -104,7 +104,7 @@ Add to your MCP settings:
 ## Usage
 
 1. **Start the server** - Run `pnpm start` or use `npx claude-monet-mcp`
-2. **Open the canvas** - Navigate to `http://localhost:3000` in your browser
+2. **Open the canvas** - Navigate to `http://localhost:51423` in your browser
 3. **Draw your idea** - Use Excalidraw tools to sketch rectangles, circles, arrows, text, or freehand
 4. **Ask Claude** - "Can you see my sketch? What do you think?"
 

@@ -94,7 +94,7 @@ app.post('/api/svg', (req, res) => {
 });
 
 // Start Express server
-const PORT = 3000;
+const PORT = 51423;
 app.listen(PORT, async () => {
   console.log(`Web interface running at http://localhost:${PORT}`);
   console.log('MCP server running on stdio');
