@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/public/claude-monet-mcp-with-text.webp" alt="Claude Monet MCP" width="400">
+  <img src="src/public/claude-monet-mcp-bg.webp" alt="Claude Monet MCP" width="400">
 </p>
 
 <p align="center">
