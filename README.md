@@ -45,8 +45,23 @@ Add to your `claude_desktop_config.json`:
 }
 ```
 
+### Cursor
+
+Add to your Cursor MCP settings (`Cursor Settings` → `Features` → `Model Context Protocol`):
+
+```json
+{
+  "mcpServers": {
+    "claude-monet": {
+      "command": "npx",
+      "args": ["-y", "claude-monet-mcp"]
+    }
+  }
+}
+```
+
 > [!TIP]
-> After adding the server, restart Claude Desktop/Code to load the MCP tools.
+> After adding the server, restart Claude Desktop/Code/Cursor to load the MCP tools.
 
 ---
 
