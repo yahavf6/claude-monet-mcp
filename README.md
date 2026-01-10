@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <em>Give Claude eyes to see your sketches. Draw in Excalidraw, Claude reads the SVG.</em>
+  <em>Let your ideas flow in strokes, not keystrokes.</em>
 </p>
 
 <p align="center">
@@ -16,9 +16,9 @@
 
 ## What is this?
 
-* :art: **Visual Input for Claude** - Sketch UI layouts, flows, and ideas visually instead of describing them in text. Claude receives your drawing as SVG and understands your visual intent.
-* :zap: **Minimal & Focused** - Just ~200 lines of code. This is NOT a diagram generator - it's visual input for Claude.
-* :rocket: **Real-time Sync** - Draw with Excalidraw's hand-drawn style canvas, changes sync instantly to Claude via MCP.
+* 🎨 **Visual thinking, amplified** - Some ideas are easier to draw than describe. Sketch freely and let AI see what you mean.
+* ✨ **Beautifully simple** - A lightweight canvas that does one thing well: bridge your imagination to AI understanding.
+* 🔄 **Instant connection** - Your strokes flow to AI in real-time via MCP. No exports, no uploads—just draw.
 
 ---
 
