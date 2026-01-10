@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude-monet__get_sketch"
+    ]
+  }
+}
