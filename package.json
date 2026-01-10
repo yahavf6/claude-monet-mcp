@@ -1,6 +1,6 @@
 {
   "name": "claude-monet-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server that gives Claude 'eyes' - sketch in Excalidraw, Claude reads the SVG",
   "type": "module",
   "main": "server.js",
