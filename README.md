@@ -24,13 +24,13 @@
 
 ## Quick Add
 
-### Claude Code
+### <img src="https://cdn.simpleicons.org/anthropic/D97757" height="20" align="center"> Claude Code
 
 ```bash
 claude mcp add claude-monet -- npx -y claude-monet-mcp
 ```
 
-### Claude Desktop
+### <img src="https://cdn.simpleicons.org/anthropic/D97757" height="20" align="center"> Claude Desktop
 
 Add to your `claude_desktop_config.json`:
 
@@ -45,7 +45,7 @@ Add to your `claude_desktop_config.json`:
 }
 ```
 
-### Cursor
+### <img src="https://cdn.simpleicons.org/cursor/000000" height="20" align="center"> Cursor
 
 Add to your Cursor MCP settings (`Cursor Settings` → `Features` → `Model Context Protocol`):
 
