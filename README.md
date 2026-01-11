@@ -20,6 +20,10 @@
 * ✨ **Beautifully simple** - A lightweight canvas that does one thing well: bridge your imagination to AI understanding.
 * 🔄 **Instant connection** - Your strokes flow to AI in real-time via MCP. No exports, no uploads—just draw.
 
+<p align="center">
+  <img src="src/public/demo.gif" alt="Claude Monet MCP Demo" width="800">
+</p>
+
 ---
 
 ## Quick Add
